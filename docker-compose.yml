@@ -91,6 +91,9 @@ include:
   - path: docker-registry/compose.yml
     project_directory: .
     env_file: docker-registry/defaults.env
+  - path: dozzle/compose.yml
+    project_directory: .
+    env_file: dozzle/defaults.env
   - path: dragonfly/compose.yml
     project_directory: .
     env_file: dragonfly/defaults.env

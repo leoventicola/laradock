@@ -1,0 +1,13 @@
+services:
+  dozzle:
+    build:
+      context: ./dozzle
+      args:
+        DOZZLE_VERSION: ${DOZZLE_VERSION}
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    ports:
+      - "${DOZZLE_HOST}:${DOZZLE_PORT}:8080"
+    networks:
+      - backend
