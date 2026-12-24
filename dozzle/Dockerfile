@@ -1,0 +1,2 @@
+ARG DOZZLE_VERSION=latest
+FROM amir20/dozzle:${DOZZLE_VERSION}
